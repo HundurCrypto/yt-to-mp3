@@ -4,7 +4,8 @@ https://github.com/user-attachments/assets/cbed3234-0825-4ee5-a131-3e7dcc943273
 
 <div align="center">
 
-<img src="assets/icon.png" width="96" alt="Icône YT to MP3">
+<img width="256" height="256" alt="icon" src="https://github.com/user-attachments/assets/78a5969a-df88-4063-a07d-012ea17bd5c0" />
+
 
 # YT to MP3
 
@@ -15,7 +16,8 @@ Une application Windows légère, rapide, avec une interface moderne en verre d�
 ![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)
 ![yt-dlp](https://img.shields.io/badge/propuls%C3%A9%20par-yt--dlp-ff8a2a)
 
-<img src="assets/screenshot.png" width="720" alt="Capture d'écran de l'application">
+<img width="1040" height="820" alt="screenshot" src="https://github.com/user-attachments/assets/05ab7412-4e5c-46a8-8162-cabf604b57be" />
+
 
 </div>
 
